@@ -1,12 +1,12 @@
 
 :root {
     --navy: #000000;
-    --blue: #2f6f9f;
-    --sky: #eaf4fb;
-    --pale: #f2f8fd;
-    --ink: #243746;
-    --muted: #617586;
-    --line: #dce8f0
+    --blue: #000000;
+    --sky: #000000;
+    --pale: #000000;
+    --ink: #000000;
+    --muted: #000000;
+    --line: #000000
 }
 
 * {
