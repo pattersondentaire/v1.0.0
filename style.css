@@ -330,44 +330,214 @@ footer a {
     text-decoration: underline
 }
 
-.card-link { display: block; color: inherit; transition: transform .18s ease, box-shadow .18s ease }
-.card-link:hover, .card-link:focus-visible { transform: translateY(-3px); box-shadow: 0 10px 24px #23415f20 }
-.card-link:focus-visible { outline: 3px solid var(--blue); outline-offset: 3px }
-.promotion-detail { max-width: 820px; margin: 0 auto; }
-.promotion-detail img { height: auto; max-height: 520px; object-fit: contain; }
-.promotion-detail .btn { background: var(--blue); color: #fff; }
+.card-link {
+    display: block;
+    color: inherit;
+    transition: transform .18s ease, box-shadow .18s ease
+}
 
-.document-panel, .extra-documents { border: 1px solid var(--line); border-radius: 12px; background: white; padding: 22px; margin: 0 0 26px; }
-.document-heading { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; margin-bottom: 16px; }
-.document-heading h2, .extra-pdf h2 { font-size: 1.35rem; margin: 0; }
-.document-heading p, .extra-pdf p { color: var(--muted); margin: 4px 0; }
-.document-btn { margin: 0; background: var(--blue); color: white; }
-.pdf-viewer { display: block; width: 100%; height: min(78vh, 900px); min-height: 560px; border: 1px solid var(--line); border-radius: 6px; background: var(--pale); }
-.file-link { margin: 12px 0 0; }
-.extra-documents summary { color: var(--navy); font-weight: bold; cursor: pointer; }
-.extra-grid { display: grid; grid-template-columns: minmax(220px, .8fr) minmax(0, 1.2fr); gap: 24px; margin-top: 18px; align-items: start; }
-.extra-image { margin: 0; }
-.extra-image img { display: block; width: 100%; max-height: 620px; object-fit: contain; border: 1px solid var(--line); border-radius: 6px; background: white; }
-.extra-image figcaption { color: var(--muted); font-size: .9rem; margin-top: 8px; }
-.small-viewer { height: 560px; min-height: 400px; }
-@media (max-width: 700px) { .document-panel, .extra-documents { padding: 15px; } .extra-grid { grid-template-columns: 1fr; } .pdf-viewer { min-height: 450px; height: 70vh; } }
+.card-link:hover, .card-link:focus-visible {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 24px #23415f20
+}
+
+.card-link:focus-visible {
+    outline: 3px solid var(--blue);
+    outline-offset: 3px
+}
+
+.promotion-detail {
+    max-width: 820px;
+    margin: 0 auto;
+}
+
+.promotion-detail img {
+    height: auto;
+    max-height: 520px;
+    object-fit: contain;
+}
+
+.promotion-detail .btn {
+    background: var(--blue);
+    color: #fff;
+}
+
+.document-panel, .extra-documents {
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    background: white;
+    padding: 22px;
+    margin: 0 0 26px;
+}
+
+.document-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    flex-wrap: wrap;
+    margin-bottom: 16px;
+}
+
+.document-heading h2, .extra-pdf h2 {
+    font-size: 1.35rem;
+    margin: 0;
+}
+
+.document-heading p, .extra-pdf p {
+    color: var(--muted);
+    margin: 4px 0;
+}
+
+.document-btn {
+    margin: 0;
+    background: var(--blue);
+    color: white;
+}
+
+.pdf-viewer {
+    display: block;
+    width: 100%;
+    height: min(78vh, 900px);
+    min-height: 560px;
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    background: var(--pale);
+}
+
+.file-link {
+    margin: 12px 0 0;
+}
+
+.extra-documents summary {
+    color: var(--navy);
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.extra-grid {
+    display: grid;
+    grid-template-columns: minmax(220px, .8fr) minmax(0, 1.2fr);
+    gap: 24px;
+    margin-top: 18px;
+    align-items: start;
+}
+
+.extra-image {
+    margin: 0;
+}
+
+.extra-image img {
+    display: block;
+    width: 100%;
+    max-height: 620px;
+    object-fit: contain;
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    background: white;
+}
+
+.extra-image figcaption {
+    color: var(--muted);
+    font-size: .9rem;
+    margin-top: 8px;
+}
+
+.small-viewer {
+    height: 560px;
+    min-height: 400px;
+}
+
+@media (max-width: 700px) {
+    .document-panel, .extra-documents {
+        padding: 15px;
+    }
+
+    .extra-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .pdf-viewer {
+        min-height: 450px;
+        height: 70vh;
+    }
+}
 
 /* Logo Patterson et navigation directe sur toutes les pages */
-.nav { display: grid; grid-template-columns: 300px minmax(0, 1fr); align-items: center; gap: 16px; }
-.brand { min-width: 0; gap: 9px; }
-.brand-logo { display: block; width: 142px; height: auto; flex: 0 0 auto; }
-.brand-copy { color: var(--navy); font-size: .9rem; font-weight: bold; white-space: nowrap; }
-.brand-copy small { white-space: nowrap; font-size: .58rem; letter-spacing: .07em; }
-.nav nav { justify-content: flex-end; align-content: center; gap: 3px; }
-.nav nav a { white-space: nowrap; padding: 6px 5px; font-size: .76rem; }
-@media (max-width: 800px) {
-    .nav { display: block; }
-    .brand { justify-content: center; }
-    .nav nav { justify-content: center; margin-top: 12px; }
+.nav {
+    display: grid;
+    grid-template-columns: 300px minmax(0, 1fr);
+    align-items: center;
+    gap: 16px;
 }
+
+.brand {
+    min-width: 0;
+    gap: 9px;
+}
+
+.brand-logo {
+    display: block;
+    width: 142px;
+    height: auto;
+    flex: 0 0 auto;
+}
+
+.brand-copy {
+    color: var(--navy);
+    font-size: .9rem;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.brand-copy small {
+    white-space: nowrap;
+    font-size: .58rem;
+    letter-spacing: .07em;
+}
+
+.nav nav {
+    justify-content: flex-end;
+    align-content: center;
+    gap: 3px;
+}
+
+.nav nav a {
+    white-space: nowrap;
+    padding: 6px 5px;
+    font-size: .76rem;
+}
+
+@media (max-width: 800px) {
+    .nav {
+        display: block;
+    }
+
+    .brand {
+        justify-content: center;
+    }
+
+    .nav nav {
+        justify-content: center;
+        margin-top: 12px;
+    }
+}
+
 @media (max-width: 560px) {
-    .brand-logo { width: 120px; }
-    .brand-copy { font-size: .85rem; }
-    .brand-copy small { font-size: .53rem; }
-    .nav nav a { padding: 7px 6px; font-size: .78rem; }
+    .brand-logo {
+        width: 120px;
+    }
+
+    .brand-copy {
+        font-size: .85rem;
+    }
+
+    .brand-copy small {
+        font-size: .53rem;
+    }
+
+    .nav nav a {
+        padding: 7px 6px;
+        font-size: .78rem;
+    }
 }
