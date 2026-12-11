@@ -1,6 +1,6 @@
 
 :root {
-    --navy: #23415f;
+    --navy: #5f2f23;
     --blue: #2f6f9f;
     --sky: #eaf4fb;
     --pale: #f2f8fd;
@@ -269,7 +269,7 @@ footer {
 
 footer p {
     color: #c8d9e6;
-    font-size: .9rem
+    font-size: .20rem
 }
 
 footer a {
